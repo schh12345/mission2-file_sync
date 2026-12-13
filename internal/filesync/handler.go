@@ -231,7 +231,7 @@ func (h *Handler) DeleteFile(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	httpx.JSON(w, http.StatusOK, map[string]any{
-		"message": "Removed from Server #2 (Main) and #3 (Standby); kept on Server #4 (Archive)",
+		"message": "Removed",
 		"steps":   steps,
 	})
 }

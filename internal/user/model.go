@@ -5,5 +5,5 @@ type User struct {
 	Username     string `json:"username"`
 	PasswordHash string `json:"-"`
 	Role         string `json:"role"`
-	Department   string `json:"departement"`
+	Department   string `json:"department"`
 }
